@@ -1,0 +1,11 @@
+Project 1
+==============
+1) create a sample react project and run the project 
+Project2
+===============
+2)Fetch the value from the user and process the value 
+     Ex: login user id and password 
+  if password == admin123 --- display the success message
+Project3
+===================
+1) create multiple pages and navigate to another page
